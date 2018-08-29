@@ -1,8 +1,2 @@
-### Date
-### Start
-### Stop
-### Interrupt
-### Delta
-### Activity
-### Comments
+### Date Start Stop Interrupt Delta Activity Comments
 
